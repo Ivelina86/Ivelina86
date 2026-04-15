@@ -1,16 +1,23 @@
-## Hi there 👋
+# Ivelina Angelova
 
-<!--
-**Ivelina86/Ivelina86** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Data Analyst with a background in Business Management and hands-on experience in Python, SQL, Excel, and Power BI.
 
-Here are some ideas to get you started:
+I enjoy working with data to find patterns, solve problems, and support better business decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Python (Pandas, NumPy)
+- SQL
+- Power BI
+- Excel
+- Data Cleaning & Analysis
+
+## Projects
+- Customer Sign-Up Behaviour Analysis
+- StreamWorks Churn Prediction
+- GreenCart Analysis
+
+## Goal
+Currently seeking an entry-level Data Analyst role or apprenticeship in the UK.
+
+## Contact
+LinkedIn:www.linkedin.com/in/ivelinaangelova
