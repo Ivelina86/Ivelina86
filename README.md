@@ -17,7 +17,7 @@ I enjoy working with data to find patterns, solve problems, and support better b
 - GreenCart Analysis
 
 ## Goal
-Currently seeking an entry-level Data Analyst role or apprenticeship in the UK.
+Currently seeking an entry-level Data Analyst role in the UK.
 
 ## Contact
 LinkedIn:www.linkedin.com/in/ivelinaangelova
